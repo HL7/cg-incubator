@@ -172,9 +172,9 @@
             </locus>
         </genomicRegion>
         <output>  <!-- 0..* outputs for the analysis event -->
-            <!-- <file>
-                <reference value="DocumentReference/genomicVCFfile_simple"/>
-            </file> -->
+            <file>
+                <reference value="DocumentReference/genomicVCFfile-simple"/>
+            </file>
             <type>
                 <coding>
                     <system value="http://hl7.org/fhir/uv/cg-incubator/CodeSystem/genomicstudy-dataformat"/>
@@ -303,9 +303,9 @@
             <description value="PIK3CA was deemed uncallable using this CNV method due to technical limitations of the assay."/>
         </genomicRegion>
         <output>  <!-- 0..* Inputs for the analysis event -->
-            <!-- <file>
-                <reference value="DocumentReference/genomicVCFfile_cnv"/>
-            </file> -->
+            <file>
+                <reference value="DocumentReference/genomicVCFfile-cnv"/>
+            </file>
             <type>
                 <coding>
                     <system value="http://hl7.org/fhir/uv/cg-incubator/CodeSystem/genomicstudy-dataformat"/>
