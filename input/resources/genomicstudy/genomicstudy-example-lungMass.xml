@@ -1,4 +1,4 @@
-<GenomicStudy xmlns="http://hl7.org/fhir" resourceDefinition="http://hl7.org/fhir/StructureDefinition/GenomicStudy|0.1.0-ci-build">
+<GenomicStudy xmlns="http://hl7.org/fhir" resourceDefinition="http://hl7.org/fhir/StructureDefinition/GenomicStudy|1.0.0-ballot">
  <!-- from Resource: id, meta, implicitRules, and language -->
  <!-- from DomainResource: text, contained, extension, and modifierExtension -->
     <id value="example-lungMass"/>
@@ -57,6 +57,11 @@
                 <system value="http://snomed.info/sct"/>
                 <code value="117040002"/>
                 <display value="Nucleic acid sequencing (procedure)"/>
+            </coding>
+            <coding>
+                <system value="http://hl7.org/fhir/uv/cg-incubator/CodeSystem/genomicstudy-methodtype"/>
+                <code value="ngs-mps"/>
+                <display value="Next-Generation (NGS)/Massively parallel sequencing (MPS)"/>
             </coding>
         </methodType>
         <changeType>
@@ -214,6 +219,11 @@
                 <system value="http://snomed.info/sct"/>
                 <code value="117040002"/>
                 <display value="Nucleic acid sequencing (procedure)"/>
+            </coding>
+            <coding>
+                <system value="http://hl7.org/fhir/uv/cg-incubator/CodeSystem/genomicstudy-methodtype"/>
+                <code value="ngs-mps"/>
+                <display value="Next-Generation (NGS)/Massively parallel sequencing (MPS)"/>
             </coding>
         </methodType>
         <changeType>
