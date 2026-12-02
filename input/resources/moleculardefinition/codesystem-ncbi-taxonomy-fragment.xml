@@ -13,6 +13,12 @@
 -->
 <CodeSystem xmlns="http://hl7.org/fhir">
   <id value="ncbi-taxonomy-fragment"/>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
+    <valueCode value="informative"/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm">
+    <valueInteger value="1"/>
+  </extension>
   <url value="http://www.ncbi.nlm.nih.gov/taxonomy"/>
   <version value="2026"/>
   <name value="NCBITaxonomyFragment"/>
