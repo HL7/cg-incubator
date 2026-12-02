@@ -1,6 +1,6 @@
 This page lists the changes in each version of the Clinical Genomics Incubator Implementation Guide, sorted by severity.
 
-### Informative Ballot (version 1.0.0-ballot)
+### STU 1 Ballot (version 1.0.0-ballot)
 
 This is the initial release of this implementation guide. GenomicStudy was published in FHIR R5 (5.0.0) and MolecularDefinition in FHIR R6 ballot 3 (6.0.0-ballot3); neither is part of FHIR core from 6.0.0-ballot4 on. This IG publishes both as additional resources, based on FHIR 6.0.0-snapshot1. The changes below are relative to those core versions. Most of them were developed in Clinical Genomics work group sessions and have no Jira ticket.
 
