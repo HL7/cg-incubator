@@ -10,19 +10,19 @@ Reference to experimental CodeSystem http://hl7.org/fhir/%
 # IPD-IMGT/HLA is not supported by tx.fhir.org, so its codes cannot be validated
 %A definition for CodeSystem 'http://www.ebi.ac.uk/ipd/imgt/hla' could not be found%
 
-# Terminology server issue, not this IG: tx.fhir.org routes Sequence Ontology to tx-nordics, which holds only a content=not-present stub of that code system and still reports every code as unknown
+# Terminology server issue, not this IG: tx.fhir.org resolves Sequence Ontology to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %in the CodeSystem 'http://www.sequenceontology.org' version%
 
-# Terminology server issue, not this IG: tx.fhir.org routes HGNC to tx-nordics, which holds only a content=not-present stub of that code system and still reports every code as unknown
+# Terminology server issue, not this IG: tx.fhir.org resolves HGNC to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %in the CodeSystem 'http://www.genenames.org' version%
 
-# Terminology server issue, not this IG: tx.fhir.org routes PharmVar to tx-nordics, which holds only a content=not-present stub of that code system and still reports every code as unknown
+# Terminology server issue, not this IG: tx.fhir.org resolves PharmVar to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %in the CodeSystem 'http://www.pharmvar.org' version%
 
-# Terminology server issue, not this IG: tx.fhir.org routes RefSeq to tx-nordics, which holds only a content=not-present stub of that code system and still reports every code as unknown
+# Terminology server issue, not this IG: tx.fhir.org resolves RefSeq to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %in the CodeSystem 'http://www.ncbi.nlm.nih.gov/refseq' version%
 
-# Terminology server issue, not this IG: tx.fhir.org routes HGNC and RefSeq to tx-nordics, which holds only content=not-present stubs of these code systems, so value sets drawing on them cannot be expanded
+# Terminology server issue, not this IG: tx.fhir.org resolves HGNC and RefSeq to content=not-present stubs on tx-nordics, so value sets drawing on them cannot be expanded
 %is not held on this server, and is provided by https://tx-nordics.fhir.org/fhir/r4, but 'handlesSelecting' isn't supported for code systems on other servers%
 
 # eld-31 fires on <Resource>.language, whose additional binding is inherited without a key from the R6 core (DomainResource.language); this IG defines no additional bindings of its own
