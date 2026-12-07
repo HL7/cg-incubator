@@ -13,14 +13,26 @@ Reference to experimental CodeSystem http://hl7.org/fhir/%
 # Terminology server issue, not this IG: tx.fhir.org resolves Sequence Ontology to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %in the CodeSystem 'http://www.sequenceontology.org' version%
 
+# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for Sequence Ontology, attached to the annotated "Unknown code" errors
+%A usable code system with URL http://www.sequenceontology.org|1.0.0 could not be resolved%
+
 # Terminology server issue, not this IG: tx.fhir.org resolves HGNC to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %in the CodeSystem 'http://www.genenames.org' version%
+
+# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for HGNC, attached to the annotated "Unknown code" errors
+%A usable code system with URL http://www.genenames.org|3.1.0 could not be resolved%
 
 # Terminology server issue, not this IG: tx.fhir.org resolves PharmVar to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %in the CodeSystem 'http://www.pharmvar.org' version%
 
+# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for PharmVar, attached to the annotated "Unknown code" errors
+%A usable code system with URL http://www.pharmvar.org|1.0.0 could not be resolved%
+
 # Terminology server issue, not this IG: tx.fhir.org resolves RefSeq to a content=not-present stub on tx-nordics and reports every code as unknown (tx-nordics itself says the code cannot be validated)
 %in the CodeSystem 'http://www.ncbi.nlm.nih.gov/refseq' version%
+
+# Terminology server issue, not this IG (FHIRsmith#498): tx-nordics' answer to tx.fhir.org's $lookup for RefSeq, attached to the annotated "Unknown code" errors
+%A usable code system with URL http://www.ncbi.nlm.nih.gov/refseq|2.0.1 could not be resolved%
 
 # Terminology server issue, not this IG: tx.fhir.org resolves HGNC and RefSeq to content=not-present stubs on tx-nordics, so value sets drawing on them cannot be expanded
 %is not held on this server, and is provided by https://tx-nordics.fhir.org/fhir/r4, but 'handlesSelecting' isn't supported for code systems on other servers%
